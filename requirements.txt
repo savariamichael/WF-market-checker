@@ -1,0 +1,6 @@
+﻿mss
+numpy
+requests
+pynput
+pyinstaller
+pillow
